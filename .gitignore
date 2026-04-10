@@ -1,0 +1,9 @@
+node_modules/
+.DS_Store
+*.log
+
+# ペット状態ファイル（インストール先に生成される）
+state.json
+
+# Bun
+bun.lockb
