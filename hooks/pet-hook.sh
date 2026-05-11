@@ -20,4 +20,4 @@ if [ ! -f "$STATE" ]; then
 fi
 
 # bun で TypeScript フックを実行（jq依存を避けるためTS化）
-bun run /Users/ronkovic/workspace/sandbox/claude-pet/hooks/pet-hook.ts 2>/dev/null || true
+bun run __REPO_DIR__/hooks/pet-hook.ts 2>/dev/null || true

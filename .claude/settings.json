@@ -1,13 +1,13 @@
 {
   "statusLine": {
     "type": "command",
-    "command": "bun run /Users/ronkovic/workspace/sandbox/claude-pet/src/index.ts"
+    "command": "bun run __REPO_DIR__/src/index.ts"
   },
   "hooks": {
     "UserPromptSubmit": [
       {
         "type": "command",
-        "command": "/Users/ronkovic/workspace/sandbox/claude-pet/hooks/pet-hook.sh"
+        "command": "__REPO_DIR__/hooks/pet-hook.sh"
       }
     ]
   }

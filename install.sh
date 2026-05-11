@@ -141,7 +141,7 @@ mkdir -p "$COMMANDS_DIR"
 # .md ファイルの中のパスを実際のインストール先に書き換えてコピー
 for mdfile in "$REPO_DIR/.claude/commands/pet/"*.md; do
   fname=$(basename "$mdfile")
-  sed "s|/Users/ronkovic/workspace/sandbox/claude-pet|$INSTALL_DIR|g" "$mdfile" > "$COMMANDS_DIR/$fname"
+  sed "s|__REPO_DIR__|$INSTALL_DIR|g" "$mdfile" > "$COMMANDS_DIR/$fname"
 done
 
 info "✓ コマンド配置完了: $COMMANDS_DIR"
